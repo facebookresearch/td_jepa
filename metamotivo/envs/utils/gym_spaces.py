@@ -27,7 +27,7 @@ def space_to_json(space: SUPPORTED_SPACES):
         }
         return state
     elif isinstance(space, gym_spaces.Discrete):
-        state = {"n": space.n, "type": "Discrete"}
+        state = {"n": int(space.n), "type": "Discrete"}
         if space.start != 0:
             state["start"] = int(space.start)
         return state
